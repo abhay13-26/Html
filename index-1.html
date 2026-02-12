@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>First Web Page</h1>
+    </header>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+    <section>
+        <h2>About us</h2>
+        <p>This section conyain information about us.</p>
+    </section>
+    <article>
+        <h2>Latest News</h2>
+        <p>This is an independent article.</p>
+    </article>
+    <footer>&copy;2026 My Website</footer>
+    
+    <audio controls>
+        <source src="song.mp3" type="audio/mpeg">
+        your browser does not support audio.
+    </audio><br>
+
+    <video width="300" controls>
+        <source src="movie.mp4" type="video/mp4">
+        your browser does not support video.
+    </video><br>
+
+    <canvas id="myCanvas" width="200" height="100" style="border: 1px solid black;"></canvas>
+    <script>
+        var c=document.getElementById("myCanvas");
+        var ctx=c.getContext("2d")
+        ctx.fillStyle="blue";
+        ctx.fillRect(20,20,100,50);
+    </script>
+
+    <form>
+        Name:<input type="text"><br><br>
+        Email:<input type="email"><br><br>
+        Date:<input type="date"><br><br>
+        Range:<input type="range"><br><br>
+        Color:<input type="color"><br><br>
+        <input type="submit">
+    </form>
+
+    <input list="browsers" name="browser">
+    <datalist id="browsers">
+        <option value="Chrome"></option>
+        <option value="Firefox"></option>
+        <option value="Edge"></option>
+    </datalist>
+</body>
+</html>
